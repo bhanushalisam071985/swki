@@ -298,3 +298,37 @@ body{font-size:16px;line-height:1.65;background:#fff}
 @media(prefers-reduced-motion:reduce){
  .hero-float-card,.about-tag{animation:none}
 }
+
+
+/* ===== AI photography refresh: clear, full-frame hero ===== */
+.hero{height:auto;min-height:0;max-height:none;overflow:hidden;background:#f7f9fd}
+.hero-photo{position:absolute;inset:0;background-image:url("../img/bima-sakhi-hero.webp");background-position:center 38%;background-size:cover;background-repeat:no-repeat}
+.hero-photo:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.99) 0%,rgba(255,255,255,.95) 27%,rgba(255,255,255,.72) 43%,rgba(255,255,255,.08) 67%,rgba(255,255,255,0) 100%)}
+.hero-copy{position:relative;inset:auto;min-height:660px;display:flex;align-items:center;padding:70px 0 90px;background:none;color:var(--navy);z-index:2}
+.hero-text{max-width:550px}
+.hero h1{font-size:clamp(2.8rem,4.5vw,4.65rem);line-height:1.02;max-width:540px;text-wrap:balance}
+.hero p.lead{color:#3f506a;font-size:1.15rem;max-width:460px}
+.hero-float-card{top:auto;bottom:12%;right:5%;z-index:3}
+.hero-orbit{display:none}
+.trust-strip{position:relative;z-index:4}
+@media(min-width:1200px){
+ .hero-copy{min-height:690px}
+ .hero-photo{background-position:center 34%}
+ .hero-photo:after{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 24%,rgba(255,255,255,.82) 39%,rgba(255,255,255,.10) 64%,transparent 100%)}
+}
+@media(max-width:991px){
+ .hero{display:flex;flex-direction:column}
+ .hero-photo{position:relative;inset:auto;height:480px;background-position:62% 30%}
+ .hero-photo:after{background:linear-gradient(0deg,rgba(255,255,255,.12),transparent 55%)}
+ .hero-copy{min-height:0;padding:35px 0 48px;background:#fff}
+ .hero-text{max-width:720px}
+ .hero h1{font-size:clamp(2.5rem,7vw,4rem)}
+ .hero-float-card{top:400px;bottom:auto;right:4%}
+}
+@media(max-width:575px){
+ .hero-photo{height:340px;background-position:62% 28%}
+ .hero-copy{padding:28px 0 38px}
+ .hero h1{font-size:2.55rem}
+ .hero p.lead{font-size:1rem}
+ .hero-float-card{top:270px;right:3%;padding:8px 10px;font-size:.78rem}
+}
