@@ -317,6 +317,7 @@ body{font-size:16px;line-height:1.65;background:#fff}
  .hero-photo:after{background:linear-gradient(90deg,#fff 0%,rgba(255,255,255,.97) 24%,rgba(255,255,255,.82) 39%,rgba(255,255,255,.10) 64%,transparent 100%)}
 }
 @media(max-width:991px){
+ .hero-photo{background-image:url("../img/bima-sakhi-hero-mobile.webp")}
  .hero{display:flex;flex-direction:column}
  .hero-photo{position:relative;inset:auto;height:480px;background-position:62% 30%}
  .hero-photo:after{background:linear-gradient(0deg,rgba(255,255,255,.12),transparent 55%)}
